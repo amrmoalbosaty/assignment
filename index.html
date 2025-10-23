@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f6f9fc;
+      padding: 30px;
+    }
+
+    .table-container {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .table-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #f0f5ff;
+      padding: 15px;
+      font-weight: bold;
+    }
+
+    .table-header input {
+      padding: 6px 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .table-header button {
+      background-color: #00aaff;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: center;
+    }
+
+    th, td {
+      padding: 12px 10px;
+      border-bottom: 1px solid #eee;
+    }
+
+    th {
+      background-color: #f7f9fb;
+      font-weight: 600;
+    }
+
+    td img {
+      width: 50px;
+      border-radius: 8px;
+    }
+
+    .action-btn {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .edit-btn, .delete-btn {
+      border: none;
+      padding: 6px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      color: white;
+    }
+
+    .edit-btn {
+      background-color: #00aaff;
+    }
+
+    .delete-btn {
+      background-color: #ff3b30;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="table-container">
+    <div class="table-header">
+      <span>Product Details</span>
+      <div>
+        <input type="text" placeholder="Product">
+        <button>+ Add New</button>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th>Product</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Owner</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td><img src="https://www.google.com/imgres?q=smart%20watch%20&imgurl=https%3A%2F%2Ftager-uploads.s3.eu-central-1.amazonaws.com%2F01DT9306%25202.jpg&imgrefurl=https%3A%2F%2Fgmlh-astor.almatjar.store%2Far%2Fp%2Fsmart-watch-dt93-asod-38&docid=9kfZPtaE2OsgFM&tbnid=nJRRGTiuj8Z75M&vet=12ahUKEwigrZfeiruQAxX2_rsIHbt8MPUQM3oECHgQAA..i&w=600&h=600&hcb=2&ved=2ahUKEwigrZfeiruQAxX2_rsIHbt8MPUQM3oECHgQAA" alt="product"></td>
+          <td>smart watch</td>
+          <td>ahmed@gmail.com</td>
+          <td>apple</td>
+          <td class="action-btn">
+            <button class="edit-btn">✏️</button>
+            <button class="delete-btn">🗑️</button>
+          </td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td><img src="https://www.google.com/imgres?q=smart%20watch%20&imgurl=https%3A%2F%2Ftager-uploads.s3.eu-central-1.amazonaws.com%2F01DT9306%25202.jpg&imgrefurl=https%3A%2F%2Fgmlh-astor.almatjar.store%2Far%2Fp%2Fsmart-watch-dt93-asod-38&docid=9kfZPtaE2OsgFM&tbnid=nJRRGTiuj8Z75M&vet=12ahUKEwigrZfeiruQAxX2_rsIHbt8MPUQM3oECHgQAA..i&w=600&h=600&hcb=2&ved=2ahUKEwigrZfeiruQAxX2_rsIHbt8MPUQM3oECHgQAA" alt="product"></td>
+          <td>smart watch</td>
+          <td>mohamed@gmail.com</td>
+          <td>apple</td>
+          <td class="action-btn">
+            <button class="edit-btn">✏️</button>
+            <button class="delete-btn">🗑️</button>
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><img src="https://www.google.com/imgres?q=smart%20watch%20&imgurl=https%3A%2F%2Ftager-uploads.s3.eu-central-1.amazonaws.com%2F01DT9306%25202.jpg&imgrefurl=https%3A%2F%2Fgmlh-astor.almatjar.store%2Far%2Fp%2Fsmart-watch-dt93-asod-38&docid=9kfZPtaE2OsgFM&tbnid=nJRRGTiuj8Z75M&vet=12ahUKEwigrZfeiruQAxX2_rsIHbt8MPUQM3oECHgQAA..i&w=600&h=600&hcb=2&ved=2ahUKEwigrZfeiruQAxX2_rsIHbt8MPUQM3oECHgQAA" alt="product"></td>
+          <td>smart watch</td>
+          <td>yousef@gmail.com</td>
+          <td>apple</td>
+          <td class="action-btn">
+            <button class="edit-btn">✏️</button>
+            <button class="delete-btn">🗑️</button>
+          </td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td><img src="https://www.google.com/imgres?q=smart%20watch%20&imgurl=https%3A%2F%2Ftager-uploads.s3.eu-central-1.amazonaws.com%2F01DT9306%25202.jpg&imgrefurl=https%3A%2F%2Fgmlh-astor.almatjar.store%2Far%2Fp%2Fsmart-watch-dt93-asod-38&docid=9kfZPtaE2OsgFM&tbnid=nJRRGTiuj8Z75M&vet=12ahUKEwigrZfeiruQAxX2_rsIHbt8MPUQM3oECHgQAA..i&w=600&h=600&hcb=2&ved=2ahUKEwigrZfeiruQAxX2_rsIHbt8MPUQM3oECHgQAA" alt="product"></td>
+          <td>smart watch</td>
+          <td>abdelrahman@gmail.com</td>
+          <td>apple</td>
+          <td class="action-btn">
+            <button class="edit-btn">✏️</button>
+            <button class="delete-btn">🗑️</button>
+          </td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td><img src="https://www.google.com/imgres?q=smart%20watch%20&imgurl=https%3A%2F%2Ftager-uploads.s3.eu-central-1.amazonaws.com%2F01DT9306%25202.jpg&imgrefurl=https%3A%2F%2Fgmlh-astor.almatjar.store%2Far%2Fp%2Fsmart-watch-dt93-asod-38&docid=9kfZPtaE2OsgFM&tbnid=nJRRGTiuj8Z75M&vet=12ahUKEwigrZfeiruQAxX2_rsIHbt8MPUQM3oECHgQAA..i&w=600&h=600&hcb=2&ved=2ahUKEwigrZfeiruQAxX2_rsIHbt8MPUQM3oECHgQAA" alt="product"></td>
+          <td>smart watch</td>
+          <td>abdullah@gmail.com</td>
+          <td>apple</td>
+          <td class="action-btn">
+            <button class="edit-btn">✏️</button>
+            <button class="delete-btn">🗑️</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</body>
+</html>
